@@ -28,7 +28,7 @@ Every one of these is a bet on what the future will need. So use the ones you ca
 - **Cost.** Hiding cut the cost by more than half in four of the five setups, summarising in three.
 - **Tasks solved.** The two were about level in four setups, and hiding was five points better in the fifth. With Qwen3-Coder 480B it was 54.8% for hiding, 53.8% for summaries and 53.4% with no shortening.
 - **Length of runs.** With two of the models, summaries made runs 13 to 15% longer than hiding did. The authors think a tidy summary encourages the agent to keep going.
-- **Shortening is not free.** In one setup, keeping everything solved the most tasks: 40.4%, against 36.4% for hiding and 31.4% for summaries.
+- **Shortening is not always free.** With Gemini 2.5 Flash (thinking), keeping everything solved more tasks, by more than chance would explain: 40.4%, against 36.4% for hiding and 31.4% for summaries. With Qwen3-32B (without thinking) it was also ahead, 17.0% against 15.0% and 16.0%, but that gap is small enough to be chance. In the other three setups, both kinds of shortening scored slightly higher, also within the range of chance.
 
 All of these were software tasks, where tool output is huge. An agent that mostly talks has less to hide.
 
