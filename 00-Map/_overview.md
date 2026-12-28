@@ -20,7 +20,7 @@
  They sit outside the agent and own the facts. Memory never overrules them.
 ```
 
-The numbers are the folders of this KB. Folder 08 puts the pieces together.
+The numbers are the folders of this KB. Folder 08 puts the pieces together, and folder 09 tests them.
 
 ## Three words that get mixed up
 
