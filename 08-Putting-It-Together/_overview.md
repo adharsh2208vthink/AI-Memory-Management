@@ -65,7 +65,7 @@ With the ten decisions made, [`04d-services-comparison.md`](../02-Memory-Types-a
 | Compact in the middle of a task | The agent still knows its goal, its changed files and its decisions |
 | Run the same tasks with memory switched off | Memory really does better. If not, remove it |
 
-The last test is easy to skip, and it is the one that tells you whether the rest was worth building.
+The last test is easy to skip, and it is the one that tells you whether the rest was worth building. Folder [`09`](../09-Testing-Memory/_overview.md) explains how to run all eight.
 
 ## What is still unsolved
 
