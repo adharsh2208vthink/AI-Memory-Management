@@ -4,7 +4,7 @@
 
 ## First question: do you need long-term memory at all?
 
-Often you do not, or not yet. Leave it out when each task stands alone, when everything the agent needs is in a system it can query, or when the whole history fits in the window. In Mem0's own test, sending the whole conversation gave the most accurate answers. Long-term memory earns its place when people come back, when history gets too long or too slow to send, or when one agent's findings help another.
+Often you do not, or not yet. Leave it out when each task stands alone, when everything the agent needs is in a system it can query, or when the whole history is short. In Mem0's own test, at about 26,000 tokens, sending the whole conversation gave the most accurate answers. In Zep's own test, at about 115,000, memory did better. Neither result settles it for your agent, so test with your own histories. Long-term memory earns its place when people come back, when history gets too long or too slow to send, or when one agent's findings help another.
 
 ## Ten decisions, in order
 
