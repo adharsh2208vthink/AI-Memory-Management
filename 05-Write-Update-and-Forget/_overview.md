@@ -71,8 +71,9 @@ Deletion is the hard one because of the copies built from other copies. If a pro
 
 - **GitHub's own numbers:** 90% of the coding agent's pull requests were merged with memory, against 83% without. Positive feedback on review comments was 77% against 75%.
 - **Mem0's own paper:** on questions about long conversations (about 26,000 tokens each), memory scored 67%, the best plain retrieval 61%, and sending the whole conversation 73%. The whole conversation was much slower, though: 17 seconds against 1.4 at the 95th percentile, the slow end of replies.
+- **Zep's own paper:** on a different test with much longer histories (about 115,000 tokens), memory came out ahead. It scored 64% against 55% for sending everything with GPT-4o-mini, and 71% against 60% with GPT-4o. With both models it did worse on questions about what the assistant itself had said earlier. With GPT-4o-mini it was also slightly worse on changed facts (74% against 77%).
 
-The second result is the one to remember. While the history still fits in the window, memory mainly buys speed and lower cost. It does not automatically buy accuracy.
+Read the last two together. At about 26,000 tokens, memory bought speed and lower cost, but not accuracy. At about 115,000 it bought accuracy too, although everything still fitted in the window. Length is the likely reason, and it fits what folder `01` says about long prompts. But the tests used different questions and products, so this is not proof. Both were run by companies that sell memory, on older models. Test with your own history lengths.
 
 ## Where the sources disagree
 
@@ -89,6 +90,6 @@ The second result is the one to remember. While the history still fits in the wi
 ## Sources in this folder
 
 - **Core path, step 7:** this page, then [`07a-agentic-memory-for-copilot--github.md`](07a-agentic-memory-for-copilot--github.md) and two sections of [`07b-about-copilot-memory--github-docs.md`](07b-about-copilot-memory--github-docs.md) ("How memories are reinforced and retired" and "What Copilot does not store")
-- **Reference shelf:** [`ref-mem0-paper--chhikara.md`](ref-mem0-paper--chhikara.md) (sections 2.1 and 4.3), [`ref-zep-paper--rasmussen.md`](ref-zep-paper--rasmussen.md) (section 2)
+- **Reference shelf:** [`ref-mem0-paper--chhikara.md`](ref-mem0-paper--chhikara.md) (sections 2.1 and 4.3), [`ref-zep-paper--rasmussen.md`](ref-zep-paper--rasmussen.md) (sections 2 and 4.3)
 
 Next: [06-Recall](../06-Recall/_overview.md)

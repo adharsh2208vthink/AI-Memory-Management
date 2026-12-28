@@ -95,7 +95,7 @@ Look these up by section. Do not read them from start to finish.
 | [`ref-coala--sumers.md`](02-Memory-Types-and-Architectures/ref-coala--sumers.md) | You need the origin of the four memory types: sections 4.1, 4.3 and 4.5 |
 | [`ref-memgpt--packer.md`](02-Memory-Types-and-Architectures/ref-memgpt--packer.md) | You want the operating-system idea in detail: section 2 |
 | [`ref-mem0-paper--chhikara.md`](05-Write-Update-and-Forget/ref-mem0-paper--chhikara.md) | You want the add, update, delete design or its test results: sections 2.1 and 4.3. No longer how the product works |
-| [`ref-zep-paper--rasmussen.md`](05-Write-Update-and-Forget/ref-zep-paper--rasmussen.md) | You need facts with start and end dates: section 2 |
+| [`ref-zep-paper--rasmussen.md`](05-Write-Update-and-Forget/ref-zep-paper--rasmussen.md) | You need facts with start and end dates, or test results on long histories: sections 2 and 4.3 |
 | [`ref-is-grep-all-you-need--sen.md`](06-Recall/ref-is-grep-all-you-need--sen.md) | You are choosing between text search and vectors: sections 4.1 and 5 |
 | [`ref-collaborative-memory--rezazadeh.md`](07-Shared-and-Multi-Tenant-Memory/ref-collaborative-memory--rezazadeh.md) | Permissions change after a memory was saved: section 3 |
 | [`ref-auditing-prompt-caching--gu.md`](07-Shared-and-Multi-Tenant-Memory/ref-auditing-prompt-caching--gu.md) | You are worried about leaks through prompt caches: sections 2.3, 4.2 and 6 |
