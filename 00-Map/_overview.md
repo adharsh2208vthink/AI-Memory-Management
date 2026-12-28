@@ -20,7 +20,7 @@
  They sit outside the agent and own the facts. Memory never overrules them.
 ```
 
-The numbers are the folders of this KB. Folder 08 puts the pieces together, and folder 09 tests them.
+The numbers are the folders of this KB. Folder 08 puts the pieces together, folder 09 tests them, and folder 10 covers attacks.
 
 ## Three words that get mixed up
 
@@ -69,7 +69,7 @@ When a text uses one of these, translate it into lifetime, owner and authority b
 
 ## What this KB leaves out
 
-Knowledge stored in the model's own weights, attacks on memory such as planted false memories, benchmark rankings, and interoperability standards. These build on the foundations here.
+Knowledge stored in the model's own weights, benchmark rankings, and interoperability standards. These build on the foundations here.
 
 ## Sources in this folder
 

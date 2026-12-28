@@ -22,6 +22,7 @@ How an AI agent keeps, updates, finds and forgets information, from a single mod
 | Recall: finding and ranking memories | `06` |
 | Shared and multi-tenant memory | `07` |
 | Testing memory (after the foundations) | `09` |
+| Attacks on memory (after the foundations) | `10` |
 
 Each folder's `_overview.md` opens by answering the main questions for that topic.
 
@@ -84,6 +85,7 @@ Four sittings work well: steps 1 to 3 (38 min), 4 and 5 (65 min), 6 to 8 (50 min
 - **After 6:** [`deeper-06c-long-running-agents--osmani.md`](04-Long-Running-Context/deeper-06c-long-running-agents--osmani.md) (18 min). How several teams keep agents running for days.
 - **After 9:** [`deeper-09-multi-agents-working--cognition.md`](07-Shared-and-Multi-Tenant-Memory/deeper-09-multi-agents-working--cognition.md) (12 min). The author of step 6b, ten months later: what does work.
 - **After 11:** [09-Testing-Memory](09-Testing-Memory/_overview.md) (6 min). How to build a test set, compare fairly and run the eight tests.
+- **After 11:** [10-Attacks-on-Memory](10-Attacks-on-Memory/_overview.md) (5 min), then [`deeper-11-memory-poisoning--owasp.md`](10-Attacks-on-Memory/deeper-11-memory-poisoning--owasp.md) (3 min). How somebody plants a false memory, and how to limit the damage.
 
 ## Reference shelf
 
@@ -107,6 +109,7 @@ Look these up by section. Do not read them from start to finish.
 | [`ref-longmemeval--wu.md`](09-Testing-Memory/ref-longmemeval--wu.md) | You are writing test questions: sections 3.2 and 3.3 |
 | [`ref-memoryarena--he.md`](09-Testing-Memory/ref-memoryarena--he.md) | You want memory compared with the whole history on complete tasks: section 4.3 |
 | [`ref-anatomy-of-agentic-memory--jiang.md`](09-Testing-Memory/ref-anatomy-of-agentic-memory--jiang.md) | You need to judge a published score: sections 4.2 and 4.3 |
+| [`ref-minja--dong.md`](10-Attacks-on-Memory/ref-minja--dong.md) | You want evidence that planted memories work: sections 3 and 5.2 to 5.4 |
 
 ## Gaps in the reading itself
 
@@ -128,13 +131,13 @@ The lessons cover these points, but there was no strong, independent source to r
 
 ## After the foundations
 
-Testing has its own lesson, folder `09`. Three natural next topics: attacks that plant false memories, consolidating memories in the background, and privacy law on deletion.
+Testing and attacks have their own lessons, folders `09` and `10`. Two natural next topics: consolidating memories in the background, and privacy law on deletion.
 
 ## How this was built
 
-- **Date:** 2026-12-28. **Sources:** 41, each with a short note and a link, plus one comparison and ten lessons written for this KB.
+- **Date:** 2026-12-28. **Sources:** 43, each with a short note and a link, plus one comparison and eleven lessons written for this KB.
 - **Research:** two rounds with Perplexity: [prompt 1](00-research-prompt.md), [answer 1](01-research-output.md), [prompt 2](00-research-prompt-2026-12-28-gap-fill.md), [answer 2](01-research-output-gap-fill.md). Links and key claims were checked against the original pages, and corrections are listed at the top of each answer. The reading order was designed here.
-- **Added later:** Reflexion, Voyager and the sources in folder `09` did not come from the Perplexity rounds. Their figures were checked against the original pages.
-- **Balance:** Anthropic wrote 5 of the 41 sources, LangChain 3. Many sources are companies writing about their own products or tests, so check the author line at the top of each file.
+- **Added later:** Reflexion, Voyager and the sources in folders `09` and `10` did not come from the Perplexity rounds. Their figures were checked against the original pages.
+- **Balance:** Anthropic wrote 5 of the 43 sources, LangChain 3. Many sources are companies writing about their own products or tests, so check the author line at the top of each file.
 - **Reading times** assume 230 words a minute.
 - The source texts belong to their authors and are not copied here.
