@@ -15,6 +15,12 @@
 
 **Short-term or long-term?** The terms are not standard. LangGraph calls everything within one thread short-term. Others mean only the context window. Say "this call", "this session" or "across sessions", and nobody has to guess.
 
+**What about entity, conversation and summary memory?** You will meet these names too. They fit inside the picture above:
+
+- **Entity memory** is facts filed under one customer, project or ticket, such as everything known about Sam. It is semantic memory, sorted by who or what it is about. It suits agents whose work centres on one thing at a time, because they can load only what concerns that thing. The label helps with finding. It does not keep customers apart on its own (folder `07`).
+- **Conversation memory** is the stored chat, which is the session log in folder `03`.
+- **Summary memory** is a shortened version of that chat, which is compaction in folder `04`.
+
 **Which kind of agent needs which?**
 
 | Agent | Needs first | Can usually wait |
@@ -26,7 +32,7 @@
 
 This table combines how several real products work. I found no study that tested it.
 
-**Which service or library?** See [`04c-services-comparison.md`](04c-services-comparison.md). First decide which of the four designs below you need.
+**Which service or library?** See [`04d-services-comparison.md`](04d-services-comparison.md). First decide which of the four designs below you need.
 
 ## The names describe content, not design
 
@@ -74,7 +80,7 @@ RAG searches a library that someone else maintains. An agent with memory also wr
 
 ## Sources in this folder
 
-- **Core path, step 4:** this page, then [`04a-memory-overview--langchain-docs.md`](04a-memory-overview--langchain-docs.md), [`04b-from-rag-to-agent-memory--monigatti.md`](04b-from-rag-to-agent-memory--monigatti.md) and [`04c-services-comparison.md`](04c-services-comparison.md)
+- **Core path, step 4:** this page, then [`04a-agent-memory--jones.md`](04a-agent-memory--jones.md) (stop at the Oracle section), [`04b-memory-overview--langchain-docs.md`](04b-memory-overview--langchain-docs.md), [`04c-from-rag-to-agent-memory--monigatti.md`](04c-from-rag-to-agent-memory--monigatti.md) and [`04d-services-comparison.md`](04d-services-comparison.md)
 - **Reference shelf:** [`ref-coala--sumers.md`](ref-coala--sumers.md) (sections 4.1, 4.3, 4.5), [`ref-memgpt--packer.md`](ref-memgpt--packer.md) (section 2)
 
 Next: [03-Session-and-Conversation-State](../03-Session-and-Conversation-State/_overview.md)

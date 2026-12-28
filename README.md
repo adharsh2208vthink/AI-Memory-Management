@@ -15,7 +15,7 @@ How an AI agent keeps, updates, finds and forgets information, from a single mod
 | Topic | Folder |
 |---|---|
 | Context assembly and token budgeting | `01` |
-| Memory types and architectures | `02` (the product comparison is [`04c-services-comparison.md`](02-Memory-Types-and-Architectures/04c-services-comparison.md)) |
+| Memory types and architectures | `02` (the product comparison is [`04d-services-comparison.md`](02-Memory-Types-and-Architectures/04d-services-comparison.md)) |
 | Session and conversation state | `03` |
 | Long-running context | `04` |
 | Write, update and forget policies | `05` |
@@ -28,7 +28,7 @@ Each folder's `_overview.md` opens by answering the main questions for that topi
 
 Each source file is a short note with a link to the original.
 
-Four sittings work well: steps 1 to 3 (38 min), 4 and 5 (55 min), 6 to 8 (50 min), 9 to 11 (41 min).
+Four sittings work well: steps 1 to 3 (38 min), 4 and 5 (62 min), 6 to 8 (50 min), 9 to 11 (41 min).
 
 ### Stage 1: the frame
 
@@ -44,10 +44,11 @@ Four sittings work well: steps 1 to 3 (38 min), 4 and 5 (55 min), 6 to 8 (50 min
 
 | # | Read | Adds to your map | Builds on | Min |
 |---|---|---|---|---|
-| 4 | [02-Memory-Types-and-Architectures](02-Memory-Types-and-Architectures/_overview.md) | The four types, which agent needs which, and four designs from simple to complex | 1, 3 | 4 |
-| | [`04a-memory-overview--langchain-docs.md`](02-Memory-Types-and-Architectures/04a-memory-overview--langchain-docs.md) | One profile or many items, and writing during or after the conversation | 1 | 10 |
-| | [`04b-from-rag-to-agent-memory--monigatti.md`](02-Memory-Types-and-Architectures/04b-from-rag-to-agent-memory--monigatti.md) | Memory as RAG that can also write | 1 | 6 |
-| | [`04c-services-comparison.md`](02-Memory-Types-and-Architectures/04c-services-comparison.md) | Ten products, grouped by the job they do | 4 | 5 |
+| 4 | [02-Memory-Types-and-Architectures](02-Memory-Types-and-Architectures/_overview.md) | The four types, which agent needs which, and four designs from simple to complex | 1, 3 | 5 |
+| | [`04a-agent-memory--jones.md`](02-Memory-Types-and-Architectures/04a-agent-memory--jones.md), only up to "How Oracle is approaching agent memory" | The type names in plain words, plus entity memory, and five questions that make memory hard | 1 | 6 |
+| | [`04b-memory-overview--langchain-docs.md`](02-Memory-Types-and-Architectures/04b-memory-overview--langchain-docs.md) | One profile or many items, and writing during or after the conversation | 1 | 10 |
+| | [`04c-from-rag-to-agent-memory--monigatti.md`](02-Memory-Types-and-Architectures/04c-from-rag-to-agent-memory--monigatti.md) | Memory as RAG that can also write | 1 | 6 |
+| | [`04d-services-comparison.md`](02-Memory-Types-and-Architectures/04d-services-comparison.md) | Ten products, grouped by the job they do | 4 | 5 |
 | 5 | [03-Session-and-Conversation-State](03-Session-and-Conversation-State/_overview.md) | The session log, the crash that causes a double refund, and what "continue on my phone" really means | 2, 3 | 5 |
 | | [`05a-12-factor-agents-state--humanlayer.md`](03-Session-and-Conversation-State/05a-12-factor-agents-state--humanlayer.md) | The agent as a loop over one list of events | 3 | 7 |
 | | [`05b-scaling-managed-agents--anthropic.md`](03-Session-and-Conversation-State/05b-scaling-managed-agents--anthropic.md) | That list as its own component, separate from the context window | 5a | 9 |
@@ -124,8 +125,8 @@ Four natural next topics: attacks that plant false memories, testing memory qual
 
 ## How this was built
 
-- **Date:** 2026-12-28. **Sources:** 35, each with a short note and a link, plus one comparison and nine lessons written for this KB.
+- **Date:** 2026-12-28. **Sources:** 36, each with a short note and a link, plus one comparison and nine lessons written for this KB.
 - **Research:** two rounds with Perplexity: [prompt 1](00-research-prompt.md), [answer 1](01-research-output.md), [prompt 2](00-research-prompt-2026-12-28-gap-fill.md), [answer 2](01-research-output-gap-fill.md). Links and key claims were checked against the original pages, and corrections are listed at the top of each answer. The reading order was designed here.
-- **Balance:** Anthropic wrote 5 of the 35 sources, LangChain 3. Many sources are companies writing about their own products or tests, so check the author line at the top of each file.
+- **Balance:** Anthropic wrote 5 of the 36 sources, LangChain 3. Many sources are companies writing about their own products or tests, so check the author line at the top of each file.
 - **Reading times** assume 230 words a minute.
 - The source texts belong to their authors and are not copied here.

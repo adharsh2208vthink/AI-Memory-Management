@@ -41,7 +41,7 @@ The shop Sam buys from is one of 500 that share the support system. In June, Sam
 
 ## Choosing a product comes last
 
-With the ten decisions made, [`04c-services-comparison.md`](../02-Memory-Types-and-Architectures/04c-services-comparison.md) becomes easy to read. Ask any vendor:
+With the ten decisions made, [`04d-services-comparison.md`](../02-Memory-Types-and-Architectures/04d-services-comparison.md) becomes easy to read. Ask any vendor:
 
 1. When a fact changes, what happens to the old one?
 2. Does a delete reach summaries, profiles and search indexes?
