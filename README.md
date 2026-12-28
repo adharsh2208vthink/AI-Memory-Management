@@ -28,7 +28,7 @@ Each folder's `_overview.md` opens by answering the main questions for that topi
 
 Each source file is a short note with a link to the original.
 
-Four sittings work well: steps 1 to 3 (38 min), 4 and 5 (62 min), 6 to 8 (50 min), 9 to 11 (41 min).
+Four sittings work well: steps 1 to 3 (38 min), 4 and 5 (64 min), 6 to 8 (50 min), 9 to 11 (41 min).
 
 ### Stage 1: the frame
 
@@ -44,7 +44,7 @@ Four sittings work well: steps 1 to 3 (38 min), 4 and 5 (62 min), 6 to 8 (50 min
 
 | # | Read | Adds to your map | Builds on | Min |
 |---|---|---|---|---|
-| 4 | [02-Memory-Types-and-Architectures](02-Memory-Types-and-Architectures/_overview.md) | The four types, which agent needs which, and four designs from simple to complex | 1, 3 | 5 |
+| 4 | [02-Memory-Types-and-Architectures](02-Memory-Types-and-Architectures/_overview.md) | The four types, which agent needs which, four designs from simple to complex, and learning from experience | 1, 3 | 7 |
 | | [`04a-agent-memory--jones.md`](02-Memory-Types-and-Architectures/04a-agent-memory--jones.md), only up to "How Oracle is approaching agent memory" | The type names in plain words, plus entity memory, and five questions that make memory hard | 1 | 6 |
 | | [`04b-memory-overview--langchain-docs.md`](02-Memory-Types-and-Architectures/04b-memory-overview--langchain-docs.md) | One profile or many items, and writing during or after the conversation | 1 | 10 |
 | | [`04c-from-rag-to-agent-memory--monigatti.md`](02-Memory-Types-and-Architectures/04c-from-rag-to-agent-memory--monigatti.md) | Memory as RAG that can also write | 1 | 6 |
@@ -94,6 +94,8 @@ Look these up by section. Do not read them from start to finish.
 | [`ref-the-complexity-trap--lindenbauer.md`](04-Long-Running-Context/ref-the-complexity-trap--lindenbauer.md) | You are choosing between hiding old output and summarising it: sections 4 and 6 |
 | [`ref-coala--sumers.md`](02-Memory-Types-and-Architectures/ref-coala--sumers.md) | You need the origin of the four memory types: sections 4.1, 4.3 and 4.5 |
 | [`ref-memgpt--packer.md`](02-Memory-Types-and-Architectures/ref-memgpt--packer.md) | You want the operating-system idea in detail: section 2 |
+| [`ref-reflexion--shinn.md`](02-Memory-Types-and-Architectures/ref-reflexion--shinn.md) | You want an agent to learn from failed attempts: sections 3 and 4.3 |
+| [`ref-voyager--wang.md`](02-Memory-Types-and-Architectures/ref-voyager--wang.md) | You want an agent to build its own library of skills: sections 2.2, 2.3, 3.3 and 3.4 |
 | [`ref-mem0-paper--chhikara.md`](05-Write-Update-and-Forget/ref-mem0-paper--chhikara.md) | You want the add, update, delete design or its test results: sections 2.1 and 4.3. No longer how the product works |
 | [`ref-zep-paper--rasmussen.md`](05-Write-Update-and-Forget/ref-zep-paper--rasmussen.md) | You need facts with start and end dates, or test results on long histories: sections 2 and 4.3 |
 | [`ref-is-grep-all-you-need--sen.md`](06-Recall/ref-is-grep-all-you-need--sen.md) | You are choosing between text search and vectors: sections 4.1 and 5 |
@@ -125,8 +127,9 @@ Four natural next topics: attacks that plant false memories, testing memory qual
 
 ## How this was built
 
-- **Date:** 2026-12-28. **Sources:** 36, each with a short note and a link, plus one comparison and nine lessons written for this KB.
+- **Date:** 2026-12-28. **Sources:** 38, each with a short note and a link, plus one comparison and nine lessons written for this KB.
 - **Research:** two rounds with Perplexity: [prompt 1](00-research-prompt.md), [answer 1](01-research-output.md), [prompt 2](00-research-prompt-2026-12-28-gap-fill.md), [answer 2](01-research-output-gap-fill.md). Links and key claims were checked against the original pages, and corrections are listed at the top of each answer. The reading order was designed here.
-- **Balance:** Anthropic wrote 5 of the 36 sources, LangChain 3. Many sources are companies writing about their own products or tests, so check the author line at the top of each file.
+- **Added later:** Reflexion and Voyager did not come from the Perplexity rounds. Their figures were checked against the papers.
+- **Balance:** Anthropic wrote 5 of the 38 sources, LangChain 3. Many sources are companies writing about their own products or tests, so check the author line at the top of each file.
 - **Reading times** assume 230 words a minute.
 - The source texts belong to their authors and are not copied here.
