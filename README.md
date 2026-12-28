@@ -28,7 +28,7 @@ Each folder's `_overview.md` opens by answering the main questions for that topi
 
 Each source file is a short note with a link to the original.
 
-Four sittings work well: steps 1 to 3 (38 min), 4 and 5 (64 min), 6 to 8 (50 min), 9 to 11 (41 min).
+Four sittings work well: steps 1 to 3 (38 min), 4 and 5 (65 min), 6 to 8 (50 min), 9 to 11 (41 min).
 
 ### Stage 1: the frame
 
@@ -44,7 +44,7 @@ Four sittings work well: steps 1 to 3 (38 min), 4 and 5 (64 min), 6 to 8 (50 min
 
 | # | Read | Adds to your map | Builds on | Min |
 |---|---|---|---|---|
-| 4 | [02-Memory-Types-and-Architectures](02-Memory-Types-and-Architectures/_overview.md) | The four types, which agent needs which, four designs from simple to complex, and learning from experience | 1, 3 | 7 |
+| 4 | [02-Memory-Types-and-Architectures](02-Memory-Types-and-Architectures/_overview.md) | The four types, which agent needs which, four designs from simple to complex, and learning from experience | 1, 3 | 8 |
 | | [`04a-agent-memory--jones.md`](02-Memory-Types-and-Architectures/04a-agent-memory--jones.md), only up to "How Oracle is approaching agent memory" | The type names in plain words, plus entity memory, and five questions that make memory hard | 1 | 6 |
 | | [`04b-memory-overview--langchain-docs.md`](02-Memory-Types-and-Architectures/04b-memory-overview--langchain-docs.md) | One profile or many items, and writing during or after the conversation | 1 | 10 |
 | | [`04c-from-rag-to-agent-memory--monigatti.md`](02-Memory-Types-and-Architectures/04c-from-rag-to-agent-memory--monigatti.md) | Memory as RAG that can also write | 1 | 6 |
@@ -108,7 +108,7 @@ Look these up by section. Do not read them from start to finish.
 The lessons cover these points, but there was no strong, independent source to read:
 
 - **A budget per part of the prompt.** Nobody has published a tested split. The table in folder `01` is my own example.
-- **Which agent needs which memory.** The table in folder `02` combines how products work. No study tested it.
+- **Which agent needs which memory.** The table in folder `02` combines how products work, and its last five rows are reasoning. No study tested it.
 - **Agents writing at the same time.** Only an older product page and a database vendor's test.
 - **Continuing on another device.** One product page, and no good explanation.
 - **A serious critique of the human memory names.** Only a short second-hand account.

@@ -29,8 +29,13 @@
 | Coding agent | Project rules in files, repository facts with evidence, progress notes | A personal profile |
 | Support agent | The exact state of the case from the systems that own it, then similar past cases | Personal details beyond the basics |
 | Background workflow | Durable state (folder `03`) | Long-term memory, until you can show that it improves later runs |
+| Research agent | Notes with their sources, and a list of open questions | A profile of the user |
+| Data analysis agent | What each table and metric means, from the data catalogue if there is one, and queries that worked before | Past conversations |
+| Company knowledge assistant | Document search that respects each reader's permissions | Personal memory |
+| Voice agent | A small profile, loaded before the phone call starts, and a short running view of the conversation | Saving new memories, until the phone call is over |
+| Team of agents | One shared record of the task, with a single writer per section (folder `07`) | Shared long-term memory |
 
-This table combines how several real products work. I found no study that tested it.
+The first four rows combine how several real products work. The last five are reasoned from the rest of this KB. No study in this KB tests either.
 
 **Which service or library?** See [`04d-services-comparison.md`](04d-services-comparison.md). First decide which of the four designs below you need.
 
