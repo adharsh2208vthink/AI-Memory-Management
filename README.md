@@ -23,8 +23,15 @@ How an AI agent keeps, updates, finds and forgets information, from a single mod
 | Shared and multi-tenant memory | `07` |
 | Testing memory (after the foundations) | `09` |
 | Attacks on memory (after the foundations) | `10` |
+| Building a POC: instructions for the team | `11` |
 
-Each folder's `_overview.md` opens by answering the main questions for that topic.
+Each lesson folder's `_overview.md` opens by answering the main questions for that topic.
+
+## Building the POC
+
+Folder `11` has the instructions for two people to build a support chat agent, give it eight kinds of memory in turn, break each one on purpose and compare the results.
+
+Start with [the POC instructions](11-POC/_overview.md) and [the guide](11-POC/agent-memory-guide.md) that goes with them. Each stage says which lesson to read, so you don't have to finish the reading path first.
 
 ## Reading path: 11 steps, about 3 hours
 
@@ -138,6 +145,7 @@ Testing and attacks have their own lessons, folders `09` and `10`. Two natural n
 - **Date:** 2026-12-28. **Sources:** 43, each with a short note and a link, plus one comparison and eleven lessons written for this KB.
 - **Research:** two rounds with Perplexity: [prompt 1](00-research-prompt.md), [answer 1](01-research-output.md), [prompt 2](00-research-prompt-2026-12-28-gap-fill.md), [answer 2](01-research-output-gap-fill.md). Links and key claims were checked against the original pages, and corrections are listed at the top of each answer. The reading order was designed here.
 - **Added later:** Reflexion, Voyager and the sources in folders `09` and `10` did not come from the Perplexity rounds. Their figures were checked against the original pages.
+- **The guide in folder `11`** was researched separately and lists its own sources, which are not in the count above.
 - **Balance:** Anthropic wrote 5 of the 43 sources, LangChain 3. Many sources are companies writing about their own products or tests, so check the author line at the top of each file.
 - **Reading times** assume 230 words a minute.
 - The source texts belong to their authors and are not copied here.

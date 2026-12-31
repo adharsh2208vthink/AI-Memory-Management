@@ -1,0 +1,17 @@
+# Addresses, logins and keys
+.env
+
+# Results, logs and local databases
+results/
+logs/
+*.log
+*.db
+*.sqlite
+
+# Saved copies and the agent's notes about customers
+snapshots/
+notes/
+
+# Python
+__pycache__/
+.venv/
